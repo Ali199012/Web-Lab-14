@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "id": "2",
+      "title": "Design global state structure",
+      "column": "To Do"
+    },
+    {
+      "id": "3",
+      "title": "Configure Express backend",
+      "column": "To Do"
+    },
+    {
+      "id": "4",
+      "title": "Implement notification system",
+      "column": "To Do"
+    },
+    {
+      "id": "5",
+      "title": "Add testing scenarios",
+      "column": "To Do"
+    },
+    {
+      "id": "ddbc750c-f391-4587-bd75-ff612e265a90",
+      "title": "work",
+      "column": "To Do"
+    },
+    {
+      "id": "7bb59598-93f0-48ce-8c84-03b382e4c19c",
+      "title": "work",
+      "column": "To Do"
+    },
+    {
+      "id": "9afca7b9-c9d2-4ba3-b7cf-89c55b075640",
+      "title": "work",
+      "column": "To Do"
+    },
+    {
+      "id": "2c31f6f3-e32f-4106-a230-018c173a1617",
+      "title": "work",
+      "column": "To Do"
+    },
+    {
+      "id": "7f43487e-a303-42ce-b9e0-7cd19f080caa",
+      "title": "Lab 14",
+      "column": "Complete"
+    }
+  ]
+}
